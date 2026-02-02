@@ -1,3 +1,12 @@
+---
+name: demo-skill
+description: This is a "hello world" example for use with `npx skills`
+license: MIT
+metadata:
+    author: slezakattack
+    version: "0.1.0"
+---
+
 # Demo Skill
 This is a test to play with `npx skills`.
 
